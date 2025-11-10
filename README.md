@@ -28,15 +28,15 @@ O objetivo principal dessas atividades é fortalecer o raciocínio lógico e con
 
 ## 📂 Estrutura do Repositório
 
-atv-Java/
-│
-├── src/
-│ ├── Questao01.java
-│ ├── Questao02.java
-│ ├── ...
-│ └── Questao30.java
-│
-└── README.md
+  atv-Java/
+  │
+  ├── src/
+  │   ├── Questao01.java
+  │   ├── Questao02.java
+  │   ├── ...
+  │   └── Questao30.java
+  │
+  └── README.md
 
 
 Cada arquivo representa uma questão independente, com código comentado e de fácil leitura.
